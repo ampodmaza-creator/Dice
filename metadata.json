@@ -1,0 +1,5 @@
+{
+  "name": "Math Dice Pro (Hebrew)",
+  "description": "A dice rolling application for math teachers with Gemini-powered problem generation based on roll results.",
+  "requestFramePermissions": []
+}
